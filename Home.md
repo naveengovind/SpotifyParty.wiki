@@ -7,6 +7,6 @@
 
 ## Table of contents
 >#### 1. [Installation](https://github.com/khanhas/spicetify-cli/wiki/Installation)
->#### 2. [Basic Usage](https://github.com/khanhas/spicetify-cli/wiki/Basic-Usage)
+>#### 2. [Usage](https://github.com/khanhas/spicetify-cli/wiki/Basic-Usage)
 >#### 3. [Features](https://github.com/khanhas/spicetify-cli/wiki/Customization)
 
